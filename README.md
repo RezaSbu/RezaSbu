@@ -1,94 +1,72 @@
-<h1 align="center">Hi there 👋, I'm Reza Ahmadi</h1>
-<h3 align="center">A Passionate Data Scientist and Software Developer</h3>
+<div align="center">
 
----
+# Hi there 👋, I'm Reza Ahmadi
 
-🎓 **Computer Science Student** at Shahid Beheshti University  
-📊 **Certified Data Scientist** – Amirkabir University of Technology  
-💼 Former Data Analyst at a Dubai-based company  
-🌍 Currently working on real-world AI solutions and open-source tools
+### Developer & Data Scientist · Shahid Beheshti University
 
----
+🚀 Building real-world AI solutions and full-stack applications
 
-## 🚀 Projects
-
-- 🧠 **RAG Chatbot** – Built a Retrieval-Augmented Generation chatbot integrating LLMs with custom document search.
-- 🎥 **Shoplifting Detection System** – Applied computer vision models to detect suspicious activity in retail environments.
-- 📈 **Dubai Analytics Platform** – Contributed to a data-driven analytics suite in a previous company, helping businesses make smarter decisions via dashboards and predictive models.
-
----
-
-## 📝 Articles & Research
-
-- 🔋 **Social Innovation and the Energy Transition in Iran**  
-  A mixed-method research exploring how social innovation can empower communities and optimize energy consumption, inspired by Germany and Japan.  
-  [Read more →](https://github.com/RezaSbu/energy-transition-research)
-
-- 📊 **Machine Learning for Renewable Energy Forecasting**  
-  A data-driven analysis using ARIMA and Random Forest to predict renewable energy adoption trends in Iran.  
-  [Read more →](https://github.com/RezaSbu/renewable-energy-ml)
-
-- 🚺 **Barriers to Female Participation in the Workforce**  
-  A qualitative study examining cultural, institutional, and social factors limiting women’s economic engagement in Iran.  
-  [Read more →](https://github.com/RezaSbu/gender-labor-study)
-
----
-
-## 🛠️ Skills & Tools
-
-### 👨‍💻 Programming
-`Python` · `JavaScript` · `SQL` · `HTML/CSS`
-
-### 🧠 Data Science & ML
-`Pandas` · `NumPy` · `Scikit-learn` · `OpenCV` · `NLTK` · `HuggingFace Transformers` · `Matplotlib` · `Jupyter`
-
-### 🌐 Frontend
-`React.js` · `TailwindCSS` · `Next.js`
-
-### 🔧 Tools & Platforms
-`Git` · `Docker` · `Linux` · `PostgreSQL` · `VS Code` · `Google Colab` · `Notion`
-
----
-
-## 📫 Let's Connect!
-
-- [LinkedIn](https://www.linkedin.com/in/your-profile)  
-- [Portfolio Website](https://yourwebsite.com)  
-- [Email](mailto:your-email@example.com)
-
----
-
-## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RezaSbu&show_icons=true&theme=default" alt="Reza's GitHub stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=RezaSbu" alt="GitHub Streak" />
-</p>
+</div>
 
 ---
 
 ## 🧠 About Me
 
-I'm a curious mind with a deep interest in turning raw data into powerful insights. I enjoy solving complex problems using AI, and I'm constantly learning new technologies to push my boundaries.
-
-Whether it's deploying machine learning models, designing frontend applications with React, or building real-time analytics tools, I'm always excited to create, collaborate, and contribute.
+- 🎓 **Computer Science Student** at Shahid Beheshti University
+- 📊 **Certified Data Scientist** – Amirkabir University of Technology
+- 💼 Former Data Analyst at a Dubai-based company
+- 🔭 Currently working on **Tabe Football**, a full-stack sports portal for Iranian football
+- 🌱 Always exploring new technologies in AI, Data Science, and Web Development
 
 ---
 
-## 🌟 Support & Follow
+## 🔥 Flagship Project: Tabe Football
 
-<p align="center">
-  <a href="https://github.com/RezaSbu?tab=followers">
-    <img src="https://img.shields.io/github/followers/RezaSbu?label=Follow&style=social" alt="GitHub followers">
-  </a>
-  <a href="https://github.com/RezaSbu">
-    <img src="https://img.shields.io/github/stars/RezaSbu?affiliations=OWNER%2CCOLLABORATOR&style=social" alt="GitHub stars">
-  </a>
-</p>
+[**Tabe Football**](https://github.com/RezaSbu/Tabe_Football) — A complete **Iranian football sports portal** built with a modern full-stack architecture:
+
+- **Frontend:** React 19 + Vite + Tailwind CSS (RTL)
+- **Backend:** Express.js + TypeScript API (20+ route modules)
+- **Database:** PostgreSQL 16 with 20+ tables
+- **Deployment:** Docker Compose (App + PostgreSQL + Nginx)
+
+**Features:** admin panel, live results, match and team management, transfers & legionnaires, standings, goal scorers, cup bracket, image gallery, contact form, and a 6-slot advertising system.
+
+> ⭐ Star the repo and check out the code: [RezaSbu/Tabe_Football](https://github.com/RezaSbu/Tabe_Football)
+
+---
+
+## 🚀 Other Projects
+
+| Project | Description |
+|---|---|
+| [**Neurabot**](https://github.com/RezaSbu/Neurabot) | Full-stack RAG chatbot that answers questions from your custom documents |
+| [**Auto-DS**](https://github.com/RezaSbu/Auto-DS) | AI-powered Data Science assistant — analyzes CSVs, builds roadmaps, generates Python code |
+| [**MO_BOT**](https://github.com/RezaSbu/MO_BOT) | AI chatbot built with React, TypeScript and Google Gemini |
+| [**Exchange Rate API**](https://github.com/RezaSbu/Exchange_Rate_Api) | FastAPI service that scrapes live currency prices and computes exchange rates |
+| [**Shoplifting Detection**](https://github.com/RezaSbu/Shoplifting_Detection) | Computer vision system to detect shoplifting in retail environments |
+
+## 📝 Research
+
+- 🔋 [Social Innovation and the Energy Transition in Iran](https://github.com/RezaSbu/Social-Innovation-and-the-Energy-Transition) — mixed-method research (ARIMA + ML) on energy transition, inspired by Germany & Japan
+- 🚺 [Tweeter Data Analysis](https://github.com/RezaSbu/Tweeter_Data) — statistical analysis of a Twitter dataset on harassment of women in Iran
+
+## 🛠️ Skills & Tools
+
+- **Programming:** `Python` · `JavaScript` · `TypeScript` · `SQL` · `HTML/CSS`
+- **Data Science & ML:** `Pandas` · `NumPy` · `Scikit-learn` · `OpenCV` · `NLTK` · `HuggingFace Transformers` · `Matplotlib` · `Jupyter`
+- **Frontend:** `React.js` · `Next.js` · `TailwindCSS` · `Vite`
+- **Backend & Tools:** `Node.js` · `Express` · `FastAPI` · `PostgreSQL` · `Docker` · `Nginx` · `Git` · `Linux`
+
+## 📈 GitHub Stats
+
+[![GitHub stats](https://github-readme-stats.vercel.app/api?username=RezaSbu&show_icons=true&theme=default)](https://github.com/RezaSbu)
+
+## 📫 Let's Connect!
+
+- 💬 [Telegram: @RezaSbu](https://t.me/RezaSbu)
+- 🔗 [LinkedIn](https://www.linkedin.com/in/your-profile) *(update with your real profile)*
+- ✉️ [Email](mailto:your-email@example.com) *(update with your real email)*
+
+---
 
 > ⭐ If you like my work, don't forget to star my repositories — it helps a lot!
-
----
