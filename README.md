@@ -1,72 +1,54 @@
-<div align="center">
+# Hi, I'm Reza Ahmadi
 
-# Hi there 👋, I'm Reza Ahmadi
+**AI Engineering · RAG · Applied Machine Learning · Data Science · Full-Stack AI**
 
-### Developer & Data Scientist · Shahid Beheshti University
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-Retrieval--Augmented%20Generation-4B5563)
 
-🚀 Building real-world AI solutions and full-stack applications
+I work on **AI engineering, retrieval-augmented generation (RAG), applied machine learning, and full-stack AI applications**. I care about building systems that are understandable, technically honest, and reproducible.
 
-</div>
+## Education
 
----
+- **BSc in Applied Mathematics** — Shahid Beheshti University (SBU)
+- **MSc in Data Science** — Islamic Azad University
 
-## 🧠 About Me
+## Focus Areas
 
-- 🎓 **Computer Science Student** at Shahid Beheshti University
-- 📊 **Certified Data Scientist** – Amirkabir University of Technology
-- 💼 Former Data Analyst at a Dubai-based company
-- 🔭 Currently working on **Tabe Football**, a full-stack sports portal for Iranian football
-- 🌱 Always exploring new technologies in AI, Data Science, and Web Development
+- Retrieval-Augmented Generation (RAG) and LLM-powered assistants
+- Applied Machine Learning and Data Science
+- Backend and full-stack AI systems with Python, FastAPI, TypeScript, and React
+- Clear documentation, testing, and reproducible project setup
 
----
+## Flagship Project
 
-## 🔥 Flagship Project: Tabe Football
+### Tabe Football
 
-[**Tabe Football**](https://github.com/RezaSbu/Tabe_Football) — A complete **Iranian football sports portal** built with a modern full-stack architecture:
+**[Tabe Football](https://tabefotbal.ir/)** is a full-stack Iranian football sports portal.
 
-- **Frontend:** React 19 + Vite + Tailwind CSS (RTL)
+- **Frontend:** React 19, Vite, Tailwind CSS (RTL)
 - **Backend:** Express.js + TypeScript API (20+ route modules)
 - **Database:** PostgreSQL 16 with 20+ tables
 - **Deployment:** Docker Compose (App + PostgreSQL + Nginx)
+- **Features:** admin panel, live results, match and team management, transfers & legionnaires, standings, goal scorers, cup bracket, image gallery, contact form, and a 6-slot advertising system
 
-**Features:** admin panel, live results, match and team management, transfers & legionnaires, standings, goal scorers, cup bracket, image gallery, contact form, and a 6-slot advertising system.
+**Website:** [tabefotbal.ir](https://tabefotbal.ir/)
 
-> ⭐ Star the repo and check out the code: [RezaSbu/Tabe_Football](https://github.com/RezaSbu/Tabe_Football)
+## Selected Projects
 
----
+- **[Pantomime (Adabazi)](https://github.com/RezaSbu/Pantomime)** — Persian, right-to-left party word-guessing PWA built with React, TypeScript, and Vite. It includes a tested game engine (Vitest), offline storage, scoring/timer rules, and a Persian word bank.
+- **[Neurabot](https://github.com/RezaSbu/Neurabot)** — Full-stack RAG product assistant: FastAPI backend, React/Vite frontend, Redis Stack vector search, OpenAI models, and SSE streaming responses over a JSON product catalog.
+- **[NeuraQueen](https://github.com/RezaSbu/NeuraQueen)** — Persian RTL customer-assistant web app for a motorcycle parts store, built with React, Vite, TypeScript, Supabase, and Google Gemini.
+- **[Auto-DS](https://github.com/RezaSbu/Auto-DS)** — React + TypeScript data-science assistant that parses uploaded CSV files, creates a goal-based analysis roadmap, and generates Python code with Google Gemini.
+- **[Exchange_Rate_Api](https://github.com/RezaSbu/Exchange_Rate_Api)** — FastAPI service that collects live currency prices from the public market page and calculates exchange rates between supported currencies.
+- **[Social Innovation and the Energy Transition](https://github.com/RezaSbu/Social-Innovation-and-the-Energy-Transition)** — Energy-data analysis notebook for Iran, Germany, and Japan (2000–2023) using ARIMA forecasts, K-Means clustering, and a Random Forest model.
 
-## 🚀 Other Projects
+## Technologies Used in My Projects
 
-| Project | Description |
-|---|---|
-| [**Neurabot**](https://github.com/RezaSbu/Neurabot) | Full-stack RAG chatbot that answers questions from your custom documents |
-| [**Auto-DS**](https://github.com/RezaSbu/Auto-DS) | AI-powered Data Science assistant — analyzes CSVs, builds roadmaps, generates Python code |
-| [**MO_BOT**](https://github.com/RezaSbu/MO_BOT) | AI chatbot built with React, TypeScript and Google Gemini |
-| [**Exchange Rate API**](https://github.com/RezaSbu/Exchange_Rate_Api) | FastAPI service that scrapes live currency prices and computes exchange rates |
-| [**Shoplifting Detection**](https://github.com/RezaSbu/Shoplifting_Detection) | Computer vision system to detect shoplifting in retail environments |
+`Python` · `FastAPI` · `TypeScript` · `React` · `Vite` · `Redis Stack` · `Supabase` · `Docker` · `pytest` · `Vitest` · `Git`
 
-## 📝 Research
+## Connect
 
-- 🔋 [Social Innovation and the Energy Transition in Iran](https://github.com/RezaSbu/Social-Innovation-and-the-Energy-Transition) — mixed-method research (ARIMA + ML) on energy transition, inspired by Germany & Japan
-- 🚺 [Tweeter Data Analysis](https://github.com/RezaSbu/Tweeter_Data) — statistical analysis of a Twitter dataset on harassment of women in Iran
-
-## 🛠️ Skills & Tools
-
-- **Programming:** `Python` · `JavaScript` · `TypeScript` · `SQL` · `HTML/CSS`
-- **Data Science & ML:** `Pandas` · `NumPy` · `Scikit-learn` · `OpenCV` · `NLTK` · `HuggingFace Transformers` · `Matplotlib` · `Jupyter`
-- **Frontend:** `React.js` · `Next.js` · `TailwindCSS` · `Vite`
-- **Backend & Tools:** `Node.js` · `Express` · `FastAPI` · `PostgreSQL` · `Docker` · `Nginx` · `Git` · `Linux`
-
-## 📈 GitHub Stats
-
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=RezaSbu&show_icons=true&theme=default)](https://github.com/RezaSbu)
-
-## 📫 Let's Connect!
-
-- 💬 [Telegram: @RezaSbu](https://t.me/RezaSbu)
-- 🔗 [LinkedIn](https://www.linkedin.com/in/your-profile) *(update with your real profile)*
-- ✉️ [Email](mailto:your-email@example.com) *(update with your real email)*
-
----
-
-> ⭐ If you like my work, don't forget to star my repositories — it helps a lot!
+- Telegram: [@RezaSbu](https://t.me/RezaSbu)
