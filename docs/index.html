@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reza Ahmadi — AI Engineering, RAG &amp; Full-Stack AI</title>
+  <meta name="description" content="Portfolio of Reza Ahmadi (RezaSbu): AI engineering, retrieval-augmented generation, applied machine learning, data science, and full-stack AI systems." />
+  <meta property="og:title" content="Reza Ahmadi — AI Engineering, RAG &amp; Full-Stack AI" />
+  <meta property="og:description" content="AI engineering, RAG, applied machine learning, data science, and full-stack AI projects." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://rezasbu.github.io/RezaSbu/" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2338bdf8'/%3E%3Cstop offset='1' stop-color='%23818cf8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%230b1120'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Segoe UI, Arial, sans-serif' font-size='32' font-weight='700' fill='url(%23g)'%3ERA%3C/text%3E%3C/svg%3E" />
+  <style>
+    :root {
+      --bg: #070b14;
+      --bg-soft: #0c1322;
+      --card: rgba(17, 25, 43, 0.82);
+      --card-strong: #111a2e;
+      --border: rgba(148, 163, 184, 0.16);
+      --border-strong: rgba(56, 189, 248, 0.38);
+      --text: #e8eefb;
+      --muted: #9aa8c2;
+      --faint: #6e7d99;
+      --accent: #38bdf8;
+      --accent-2: #818cf8;
+      --accent-3: #34d399;
+      --shadow: 0 24px 70px rgba(2, 6, 23, 0.55);
+      --radius: 20px;
+      --max: 1140px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--text);
+      background:
+        radial-gradient(900px 520px at 85% -10%, rgba(56, 189, 248, 0.16), transparent 62%),
+        radial-gradient(720px 460px at 5% 8%, rgba(129, 140, 248, 0.15), transparent 60%),
+        radial-gradient(800px 520px at 50% 105%, rgba(52, 211, 153, 0.08), transparent 62%),
+        var(--bg);
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(100% - 40px, var(--max)); margin: 0 auto; }
+    .skip { position: absolute; left: -999px; top: 8px; background: var(--accent); color: #04111f; padding: 8px 14px; border-radius: 8px; font-weight: 700; z-index: 99; }
+    .skip:focus { left: 16px; }
+
+    /* Header */
+    header.site {
+      position: sticky; top: 0; z-index: 20;
+      backdrop-filter: blur(16px);
+      background: rgba(7, 11, 20, 0.76);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; gap: 18px; height: 68px; }
+    .brand { display: inline-flex; align-items: center; gap: 11px; font-weight: 800; letter-spacing: 0.2px; }
+    .brand-mark {
+      width: 36px; height: 36px; border-radius: 11px; display: grid; place-items: center;
+      background: linear-gradient(135deg, rgba(56,189,248,.22), rgba(129,140,248,.25));
+      border: 1px solid var(--border-strong); color: var(--accent); font-size: 14px; font-weight: 800;
+    }
+    .brand small { display: block; font-size: 11px; font-weight: 500; color: var(--muted); letter-spacing: .4px; }
+    .nav-links { display: flex; align-items: center; gap: 6px; }
+    .nav-links a { padding: 8px 12px; border-radius: 10px; color: var(--muted); font-size: 14px; font-weight: 600; transition: color .15s, background .15s; }
+    .nav-links a:hover, .nav-links a:focus-visible { color: var(--text); background: rgba(148, 163, 184, 0.09); outline: none; }
+    .nav-toggle { display: none; background: transparent; border: 1px solid var(--border); color: var(--text); border-radius: 10px; padding: 7px 10px; cursor: pointer; }
+
+    /* Hero */
+    .hero { padding: 88px 0 56px; position: relative; overflow: hidden; }
+    .hero-grid { display: grid; grid-template-columns: 1.25fr .75fr; gap: 40px; align-items: center; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase; color: var(--accent); margin-bottom: 16px; }
+    .eyebrow::before { content: ""; width: 22px; height: 1px; background: var(--accent); display: inline-block; }
+    h1 { font-size: clamp(38px, 6vw, 66px); line-height: 1.04; margin: 0 0 16px; letter-spacing: -1.8px; }
+    .grad { background: linear-gradient(110deg, #7dd3fc 5%, #a5b4fc 52%, #6ee7b7 96%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .lead { color: var(--muted); font-size: clamp(16px, 2vw, 19px); max-width: 640px; margin: 0 0 28px; }
+    .lead strong { color: var(--text); font-weight: 650; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn { display: inline-flex; align-items: center; gap: 9px; padding: 11px 18px; border-radius: 12px; font-weight: 700; font-size: 14px; border: 1px solid transparent; transition: transform .15s, border-color .15s, background .15s; }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary { color: #04111f; background: linear-gradient(120deg, var(--accent), #a5b4fc); box-shadow: 0 12px 32px rgba(56, 189, 248, 0.24); }
+    .btn-ghost { color: var(--text); background: rgba(17, 25, 43, 0.7); border-color: var(--border); }
+    .btn-ghost:hover { border-color: var(--border-strong); background: rgba(17, 25, 43, 0.96); }
+    .hero-card { position: relative; padding: 26px; border-radius: 24px; background: linear-gradient(180deg, rgba(17,25,43,.92), rgba(10,16,30,.94)); border: 1px solid var(--border); box-shadow: var(--shadow); }
+    .hero-card::before { content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1px; background: linear-gradient(140deg, rgba(56,189,248,.55), transparent 40%, rgba(129,140,248,.4)); -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; pointer-events: none; }
+    .terminal-top { display: flex; gap: 7px; margin-bottom: 18px; }
+    .terminal-top span { width: 10px; height: 10px; border-radius: 50%; background: #334155; }
+    .terminal-top span:nth-child(1) { background: #f87171; }
+    .terminal-top span:nth-child(2) { background: #fbbf24; }
+    .terminal-top span:nth-child(3) { background: #34d399; }
+    .code-line { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13px; color: #cbd5e1; margin: 7px 0; }
+    .code-line .k { color: #7dd3fc; }
+    .code-line .s { color: #86efac; }
+    .code-line .c { color: #64748b; }
+    .stat-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 20px; }
+    .stat { padding: 12px 10px; border-radius: 12px; background: rgba(7, 11, 20, 0.62); border: 1px solid var(--border); text-align: center; }
+    .stat b { display: block; font-size: 16px; color: var(--text); }
+    .stat span { font-size: 11px; color: var(--muted); letter-spacing: .3px; }
+
+    /* Sections */
+    section { padding: 58px 0; }
+    .section-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; margin-bottom: 28px; }
+    .section-head h2 { margin: 0; font-size: clamp(26px, 3.2vw, 38px); letter-spacing: -0.8px; line-height: 1.15; }
+    .section-head p { margin: 8px 0 0; color: var(--muted); max-width: 650px; font-size: 15px; }
+    .kicker { font-size: 12px; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: 1.4px; margin-bottom: 8px; }
+
+    /* Flagship */
+    .flagship { border-radius: 26px; padding: 34px; background: linear-gradient(135deg, rgba(17, 25, 43, .96), rgba(12, 19, 34, .96)); border: 1px solid var(--border); box-shadow: var(--shadow); position: relative; overflow: hidden; }
+    .flagship::after { content: ""; position: absolute; width: 360px; height: 360px; border-radius: 50%; right: -140px; top: -160px; background: radial-gradient(circle, rgba(56,189,248,.2), transparent 68%); pointer-events: none; }
+    .flagship-top { display: flex; flex-wrap: wrap; gap: 14px; align-items: flex-start; justify-content: space-between; margin-bottom: 22px; }
+    .flagship h3 { margin: 0 0 6px; font-size: clamp(24px, 3vw, 34px); letter-spacing: -0.6px; }
+    .flagship .sub { margin: 0; color: var(--muted); max-width: 680px; }
+    .tag { display: inline-flex; align-items: center; padding: 5px 10px; border-radius: 999px; font-size: 12px; font-weight: 650; color: #bae6fd; background: rgba(56,189,248,.1); border: 1px solid rgba(56,189,248,.22); white-space: nowrap; }
+    .arch-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 22px 0; }
+    .arch-card { padding: 16px; border-radius: 15px; background: rgba(7, 11, 20, .55); border: 1px solid var(--border); }
+    .arch-card h4 { margin: 0 0 6px; font-size: 11px; text-transform: uppercase; letter-spacing: 1.1px; color: var(--accent); }
+    .arch-card p { margin: 0; font-size: 13px; color: var(--muted); }
+    .arch-card p strong { color: var(--text); font-weight: 650; }
+    .feature-list { display: flex; flex-wrap: wrap; gap: 9px; margin: 18px 0 24px; padding: 0; list-style: none; }
+    .feature-list li { font-size: 12.5px; color: #cbd5e1; padding: 6px 11px; border-radius: 9px; border: 1px solid var(--border); background: rgba(148, 163, 184, 0.06); }
+    .flagship-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; padding-top: 20px; border-top: 1px solid var(--border); }
+    .flagship-foot span { color: var(--faint); font-size: 12.5px; }
+
+    /* Projects */
+    .projects { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .project { display: flex; flex-direction: column; padding: 22px; border-radius: 18px; background: var(--card); border: 1px solid var(--border); transition: transform .18s, border-color .18s, background .18s; }
+    .project:hover { transform: translateY(-3px); border-color: var(--border-strong); background: rgba(20, 30, 52, 0.92); }
+    .project-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 12px; }
+    .project-icon { width: 38px; height: 38px; border-radius: 11px; display: grid; place-items: center; background: rgba(56, 189, 248, 0.1); border: 1px solid rgba(56, 189, 248, 0.2); color: var(--accent); }
+    .project-arrow { color: var(--faint); font-size: 18px; transition: color .15s, transform .15s; }
+    .project:hover .project-arrow { color: var(--accent); transform: translate(2px, -2px); }
+    .project h3 { margin: 0 0 8px; font-size: 18px; letter-spacing: -0.2px; }
+    .project p { margin: 0 0 16px; color: var(--muted); font-size: 13.5px; line-height: 1.6; flex: 1; }
+    .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; }
+    .chip { font-size: 11px; font-weight: 650; color: #cbd5e1; background: rgba(148, 163, 184, 0.09); border: 1px solid var(--border); border-radius: 7px; padding: 3px 7px; }
+
+    /* Focus / stack */
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    .panel { padding: 26px; border-radius: 20px; background: var(--card); border: 1px solid var(--border); }
+    .panel h3 { margin: 0 0 16px; font-size: 19px; letter-spacing: -0.2px; }
+    .focus-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+    .focus-list li { display: flex; gap: 12px; align-items: flex-start; color: var(--muted); font-size: 14px; }
+    .focus-list li::before { content: ""; width: 8px; height: 8px; border-radius: 50%; margin-top: 8px; flex: 0 0 8px; background: linear-gradient(135deg, var(--accent), var(--accent-2)); box-shadow: 0 0 0 4px rgba(56, 189, 248, 0.1); }
+    .stack { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+    .stack span { padding: 7px 11px; border-radius: 10px; font-size: 12.5px; font-weight: 650; color: #dbeafe; background: rgba(56, 189, 248, 0.08); border: 1px solid rgba(56, 189, 248, 0.18); }
+    .edu-grid { display: grid; gap: 12px; }
+    .edu { padding: 16px; border-radius: 14px; background: rgba(7, 11, 20, 0.5); border: 1px solid var(--border); }
+    .edu b { display: block; font-size: 14.5px; }
+    .edu span { color: var(--muted); font-size: 13px; }
+
+    /* Contact */
+    .contact { text-align: center; padding: 54px 26px; border-radius: 24px; background: linear-gradient(135deg, rgba(17,25,43,.95), rgba(12,19,34,.95)); border: 1px solid var(--border); box-shadow: var(--shadow); }
+    .contact h2 { margin: 0 0 10px; font-size: clamp(26px, 3.5vw, 38px); letter-spacing: -0.8px; }
+    .contact p { color: var(--muted); max-width: 560px; margin: 0 auto 24px; }
+    .contact-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+    footer { border-top: 1px solid var(--border); padding: 24px 0 34px; color: var(--faint); font-size: 13px; }
+    .footer-inner { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+    footer a { color: var(--muted); }
+    footer a:hover { color: var(--accent); }
+
+    @media (max-width: 940px) {
+      .hero-grid { grid-template-columns: 1fr; gap: 30px; }
+      .hero { padding-top: 62px; }
+      .arch-grid { grid-template-columns: repeat(2, 1fr); }
+      .projects { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 680px) {
+      .wrap { width: min(100% - 28px, var(--max)); }
+      .nav-links { display: none; position: absolute; top: 68px; left: 14px; right: 14px; padding: 10px; flex-direction: column; align-items: stretch; background: #0c1322; border: 1px solid var(--border); border-radius: 14px; box-shadow: var(--shadow); }
+      .nav-links.open { display: flex; }
+      .nav-toggle { display: inline-flex; }
+      .hero { padding: 47px 0 34px; }
+      .flagship { padding: 22px; }
+      .arch-grid, .projects, .two-col { grid-template-columns: 1fr; }
+      .section-head { align-items: flex-start; flex-direction: column; }
+      section { padding: 42px 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition: none !important; animation: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site">
+    <div class="wrap nav">
+      <a class="brand" href="#top" aria-label="Reza Ahmadi home">
+        <span class="brand-mark" aria-hidden="true">RA</span>
+        <span>Reza Ahmadi<small>AI Engineering &amp; Full-Stack AI</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" onclick="var n=document.getElementById('navlinks');var open=n.classList.toggle('open');this.setAttribute('aria-expanded',open);">Menu</button>
+      <nav class="nav-links" id="navlinks" aria-label="Main navigation">
+        <a href="#flagship">Flagship</a>
+        <a href="#projects">Projects</a>
+        <a href="#focus">Focus</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">AI Engineer · Developer</div>
+          <h1>Hi, I'm <span class="grad">Reza Ahmadi</span>.</h1>
+          <p class="lead">I work on <strong>AI engineering, retrieval-augmented generation (RAG), applied machine learning, and full-stack AI applications</strong>. I care about building systems that are understandable, technically honest, and reproducible.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#projects">Explore projects <span aria-hidden="true">→</span></a>
+            <a class="btn btn-ghost" href="https://github.com/RezaSbu" target="_blank" rel="noopener noreferrer">GitHub profile <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-ghost" href="https://t.me/RezaSbu" target="_blank" rel="noopener noreferrer">Telegram <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="Technical profile summary">
+          <div class="terminal-top" aria-hidden="true"><span></span><span></span><span></span></div>
+          <div class="code-line"><span class="c"># focus</span></div>
+          <div class="code-line"><span class="k">stack</span> = [<span class="s">"Python"</span>, <span class="s">"FastAPI"</span>, <span class="s">"TypeScript"</span>, <span class="s">"React"</span>]</div>
+          <div class="code-line"><span class="k">interests</span> = [<span class="s">"RAG"</span>, <span class="s">"LLM apps"</span>, <span class="s">"Applied ML"</span>]</div>
+          <div class="code-line"><span class="k">principles</span> = [<span class="s">"clear"</span>, <span class="s">"tested"</span>, <span class="s">"honest"</span>]</div>
+          <div class="stat-row">
+            <div class="stat"><b>6</b><span>Selected projects</span></div>
+            <div class="stat"><b>RAG</b><span>Full-stack focus</span></div>
+            <div class="stat"><b>PWA</b><span>Offline-first work</span></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="flagship">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="kicker">Flagship Project</div>
+            <h2>Case study: Tabe Football</h2>
+            <p>A full-stack Iranian football sports portal with a React 19 frontend, Express/TypeScript API, PostgreSQL 16 database, and Docker Compose deployment.</p>
+          </div>
+        </div>
+        <article class="flagship">
+          <div class="flagship-top">
+            <div>
+              <h3>Tabe Football</h3>
+              <p class="sub">A complete Persian-language football portal covering live match data, league management, transfers, media, and advertising workflows.</p>
+            </div>
+            <span class="tag">Full-stack sports portal</span>
+          </div>
+
+          <div class="arch-grid" aria-label="Architecture">
+            <div class="arch-card">
+              <h4>Frontend</h4>
+              <p><strong>React 19</strong> + Vite + Tailwind CSS, built for RTL Persian layouts.</p>
+            </div>
+            <div class="arch-card">
+              <h4>Backend</h4>
+              <p><strong>Express.js + TypeScript</strong> API with 20+ route modules.</p>
+            </div>
+            <div class="arch-card">
+              <h4>Database</h4>
+              <p><strong>PostgreSQL 16</strong> with 20+ tables for football and content data.</p>
+            </div>
+            <div class="arch-card">
+              <h4>Deployment</h4>
+              <p><strong>Docker Compose</strong> running the App, PostgreSQL, and Nginx.</p>
+            </div>
+          </div>
+
+          <ul class="feature-list" aria-label="Portal features">
+            <li>Admin panel</li>
+            <li>Live results</li>
+            <li>Match management</li>
+            <li>Team management</li>
+            <li>Transfers &amp; legionnaires</li>
+            <li>Standings</li>
+            <li>Goal scorers</li>
+            <li>Cup bracket</li>
+            <li>Image gallery</li>
+            <li>Contact form</li>
+            <li>6-slot advertising system</li>
+          </ul>
+
+          <div class="flagship-foot">
+            <span>Live website: tabefotbal.ir</span>
+            <a class="btn btn-primary" href="https://tabefotbal.ir/" target="_blank" rel="noopener noreferrer">Visit Tabe Football <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="kicker">Selected Work</div>
+            <h2>Projects</h2>
+            <p>Real repositories spanning RAG assistants, Gemini-powered apps, data science, and tested frontend engineering.</p>
+          </div>
+        </div>
+        <div class="projects">
+          <a class="project" href="https://github.com/RezaSbu/Pantomime" target="_blank" rel="noopener noreferrer">
+            <div class="project-top">
+              <span class="project-icon" aria-hidden="true">🎭</span><span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
+            <h3>Pantomime (Adabazi)</h3>
+            <p>Persian, right-to-left party word-guessing PWA built with React, TypeScript, and Vite. Includes a tested game engine (Vitest), offline storage, scoring/timer rules, and a Persian word bank.</p>
+            <div class="chips"><span class="chip">React</span><span class="chip">TypeScript</span><span class="chip">Vite</span><span class="chip">PWA</span><span class="chip">Vitest</span></div>
+          </a>
+
+          <a class="project" href="https://github.com/RezaSbu/Neurabot" target="_blank" rel="noopener noreferrer">
+            <div class="project-top">
+              <span class="project-icon" aria-hidden="true">🤖</span><span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
+            <h3>Neurabot</h3>
+            <p>Full-stack RAG product assistant with a FastAPI backend, React/Vite frontend, Redis Stack vector search, OpenAI models, and SSE streaming responses over a JSON product catalog.</p>
+            <div class="chips"><span class="chip">FastAPI</span><span class="chip">Redis Stack</span><span class="chip">OpenAI</span><span class="chip">RAG</span><span class="chip">SSE</span></div>
+          </a>
+
+          <a class="project" href="https://github.com/RezaSbu/NeuraQueen" target="_blank" rel="noopener noreferrer">
+            <div class="project-top">
+              <span class="project-icon" aria-hidden="true">🛠️</span><span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
+            <h3>NeuraQueen</h3>
+            <p>Persian RTL customer-assistant web app for a motorcycle parts store, built with React, Vite, TypeScript, Supabase, and Google Gemini.</p>
+            <div class="chips"><span class="chip">React</span><span class="chip">Supabase</span><span class="chip">Gemini</span><span class="chip">RTL</span></div>
+          </a>
+
+          <a class="project" href="https://github.com/RezaSbu/Auto-DS" target="_blank" rel="noopener noreferrer">
+            <div class="project-top">
+              <span class="project-icon" aria-hidden="true">📊</span><span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
+            <h3>Auto-DS</h3>
+            <p>React + TypeScript data-science assistant that parses uploaded CSV files, creates a goal-based analysis roadmap, and generates Python code with Google Gemini.</p>
+            <div class="chips"><span class="chip">React</span><span class="chip">TypeScript</span><span class="chip">Gemini</span><span class="chip">CSV</span><span class="chip">Vite</span></div>
+          </a>
+
+          <a class="project" href="https://github.com/RezaSbu/Exchange_Rate_Api" target="_blank" rel="noopener noreferrer">
+            <div class="project-top">
+              <span class="project-icon" aria-hidden="true">💱</span><span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
+            <h3>Exchange_Rate_Api</h3>
+            <p>FastAPI service that collects live currency prices from the public market page and calculates exchange rates between supported currencies.</p>
+            <div class="chips"><span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">pytest</span><span class="chip">CI</span></div>
+          </a>
+
+          <a class="project" href="https://github.com/RezaSbu/Social-Innovation-and-the-Energy-Transition" target="_blank" rel="noopener noreferrer">
+            <div class="project-top">
+              <span class="project-icon" aria-hidden="true">🔬</span><span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
+            <h3>Social Innovation &amp; the Energy Transition</h3>
+            <p>Energy-data analysis notebook for Iran, Germany, and Japan (2000–2023) using ARIMA forecasts, K-Means clustering, and a Random Forest model.</p>
+            <div class="chips"><span class="chip">Python</span><span class="chip">ARIMA</span><span class="chip">K-Means</span><span class="chip">Random Forest</span></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="focus">
+      <div class="wrap">
+        <div class="two-col">
+          <div class="panel">
+            <div class="kicker">Focus Areas</div>
+            <h3>What I work on</h3>
+            <ul class="focus-list">
+              <li>Retrieval-Augmented Generation (RAG) and LLM-powered assistants</li>
+              <li>Applied Machine Learning and Data Science</li>
+              <li>Backend and full-stack AI systems with Python, FastAPI, TypeScript, and React</li>
+              <li>Clear documentation, testing, and reproducible project setup</li>
+            </ul>
+          </div>
+          <div class="panel" id="education">
+            <div class="kicker">Education</div>
+            <h3>Academic background</h3>
+            <div class="edu-grid">
+              <div class="edu"><b>MSc in Data Science</b><span>Islamic Azad University</span></div>
+              <div class="edu"><b>BSc in Applied Mathematics</b><span>Shahid Beheshti University (SBU)</span></div>
+            </div>
+            <div class="stack" aria-label="Technologies used in projects">
+              <span>Python</span><span>FastAPI</span><span>TypeScript</span><span>React</span><span>Vite</span><span>Redis Stack</span><span>Supabase</span><span>Docker</span><span>pytest</span><span>Vitest</span><span>Git</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <div class="contact">
+          <div class="kicker">Connect</div>
+          <h2>Let's connect</h2>
+          <p>Find my code and projects on GitHub, or reach out on Telegram.</p>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="https://github.com/RezaSbu" target="_blank" rel="noopener noreferrer">github.com/RezaSbu <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-ghost" href="https://t.me/RezaSbu" target="_blank" rel="noopener noreferrer">Telegram @RezaSbu <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>© 2026 Reza Ahmadi · Built with plain HTML, CSS &amp; JavaScript</span>
+      <span><a href="https://github.com/RezaSbu" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://t.me/RezaSbu" target="_blank" rel="noopener noreferrer">Telegram</a></span>
+    </div>
+  </footer>
+</body>
+</html>
