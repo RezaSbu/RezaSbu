@@ -51,4 +51,6 @@ I work on **AI engineering, retrieval-augmented generation (RAG), applied machin
 
 ## Connect
 
+- **Portfolio:** [rezasbu.github.io/RezaSbu](https://rezasbu.github.io/RezaSbu/)
+- GitHub: [@RezaSbu](https://github.com/RezaSbu)
 - Telegram: [@RezaSbu](https://t.me/RezaSbu)
