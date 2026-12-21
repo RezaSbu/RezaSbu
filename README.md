@@ -14,7 +14,7 @@ I am a **Shahid Beheshti University alumnus** focused on **Computer Science, art
 
 ## Education
 
-- ** CS in Shahid Beheshti University (SBU)**
+- **CS in Shahid Beheshti University (SBU)**
 
 ## Computer Science & AI Interests
 
